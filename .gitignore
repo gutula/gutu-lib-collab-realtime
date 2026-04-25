@@ -1,0 +1,9 @@
+node_modules/
+dist/
+artifacts/
+coverage/
+.DS_Store
+*.tsbuildinfo
+.tmp/
+.gutu/
+bun.lockb

@@ -1,0 +1,11 @@
+{
+  "name": "gutu-lib-collab-realtime",
+  "private": true,
+  "type": "module",
+  "workspaces": ["framework/libraries/*"],
+  "scripts": {
+    "build": "bun run --cwd framework/libraries/collab-realtime build",
+    "typecheck": "bun run --cwd framework/libraries/collab-realtime typecheck",
+    "test": "bun run --cwd framework/libraries/collab-realtime test"
+  }
+}
